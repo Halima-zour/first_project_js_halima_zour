@@ -47,8 +47,10 @@ if (asck.toLowerCase() == "sign up") {
         while( age.length <=0 || age.length>=3){
             age=prompt(" kas age ikon fih 3la a9al 1 o max 2")
         } 
-        while
-
+        
+       while(isNaN(age)  ){
+            age=prompt(" khask tktab age  number")
+       }
 
 } else if (asck.toLowerCase() == "login") {
 

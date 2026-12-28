@@ -77,19 +77,31 @@ if (asck.toLowerCase() == "sign up") {
     information.push(user)
     console.log(information)
 } else if (asck.toLowerCase() == "login") {
-
+  
   let emailee=prompt(" enter email")
    let motpass=prompt(" enter password")
    let confermemail= information.some(e=> e.emaile === emailee)
    let confermmotpass= information.some(e => e.passworde == motpass)
-   if( !confermemail || !confermmotpass)
-
-    console.log(" 3nda eail ola mot de pass ghalat")
+   if( !confermemail || !confermmotpass){
+     console.log(" 3nda eail ola mot de pass ghalat")
+     console.log(" welcome to your compt")
+    let chechepassword= confirm(" bghit tbad l pass word")
+    if(chechepassword){
+        let newpassword= prompt(" enter new passwword")
+        information.some(e=> {
+        if( e.passwordee == motpass){
+            e.passwordee = newpassword
+        }
+        })
+    }
+     console.log(information)
+}
+    
   
 } else {
     console.log("Chokran");
 }
-
+ // * After the user logs in, display the amount they have in their bank (user's choice) and offer them services:
 
 
 // ### First Project JavaScript:

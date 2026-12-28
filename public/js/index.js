@@ -71,10 +71,15 @@ if (asck.toLowerCase() == "sign up") {
         confirme =prompt(" email machi bhal bhal")
        }
 
+        information[0].nome=nom
+        information[0].agee=age
+        information[0].emaile=email
+        information[0].psswordee=passworde
+       console.log(information)
 } else if (asck.toLowerCase() == "login") {
 
-    console.log("Welcome to login");
-
+  let emailee=prompt(" enter email")
+   let motpass=prompt()
 } else {
     console.log("Chokran");
 }

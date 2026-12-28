@@ -36,17 +36,19 @@ if (asck.toLowerCase() == "sign up") {
        
 
         let email=prompt("enter email").trim().toLocaleLowerCase()
- let log =  email.split("")
- log.map(e=>{
-     if( e == " "){
-        log.splice(log.indexOf(e),1)
-     }
-     console.log(e)
- })
-  if(  log<)
+        while(email.includes(" ") || email.length<10){
+            email=prompt(" khas ikon fi 10 caracter bla espace")
+        }
+        while(/[/*%$?]/.test(email) || email.split("@").length !== 2 ){
+            email=prompt(" kas email ikon fi @ whda o matkonch fih hta chi karacter akh")
+        }
 
+        let age =prompt(" enter age").trim()
+        while( age.length <=0 || age.length>=3){
+            age=prompt(" kas age ikon fih 3la a9al 1 o max 2")
+        } 
+        while
 
- 
 
 } else if (asck.toLowerCase() == "login") {
 

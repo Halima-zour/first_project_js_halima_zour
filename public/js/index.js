@@ -44,13 +44,29 @@ if (asck.toLowerCase() == "sign up") {
         }
 
         let age =prompt(" enter age").trim()
-        while( age.length <=0 || age.length>=3){
+        while( age.length ==0 || age.length>=3){
             age=prompt(" kas age ikon fih 3la a9al 1 o max 2")
         } 
         
        while(isNaN(age)  ){
             age=prompt(" khask tktab age  number")
        }
+
+       let passworde=prompt(" enter passwworde").trim()
+       while(passworde.length <7){
+        passworde=prompt(" khask dir fiha 3a a9al 7 caeacter")
+       }
+           const Digit = () => (passworde.match(/\d/g) || []).length === 1
+       while(!Digit){
+        passworde=prompt("kask dir wahd ra9m")
+       }
+       let carcter=["$","%","/",":" ,"+","-","#"]
+      let includ= carcter.some(e=> passworde.includes(e)
+       )
+       if(!includ){
+              email=prompt(" kask tkab 3al a9al caeater wahd")
+       }
+       let confirme = prompt("conform password")
 
 } else if (asck.toLowerCase() == "login") {
 

@@ -67,6 +67,9 @@ if (asck.toLowerCase() == "sign up") {
               email=prompt(" kask tkab 3al a9al caeater wahd")
        }
        let confirme = prompt("conform password")
+       while( confirme != email){
+        confirme =prompt(" email machi bhal bhal")
+       }
 
 } else if (asck.toLowerCase() == "login") {
 

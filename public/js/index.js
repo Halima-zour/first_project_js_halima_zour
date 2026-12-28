@@ -1,8 +1,7 @@
-let information=[
-    {
-       
-        money : 100
-    }
+let user ={
+    money:100
+}
+let information=[ 
 ]
 
 
@@ -64,22 +63,29 @@ if (asck.toLowerCase() == "sign up") {
       let includ= carcter.some(e=> passworde.includes(e)
        )
        if(!includ){
-              email=prompt(" kask tkab 3al a9al caeater wahd")
+              passworde=prompt(" kask tkab 3al a9al caeater wahd")
        }
        let confirme = prompt("conform password")
-       while( confirme != email){
+       while( confirme != passworde){
         confirme =prompt(" email machi bhal bhal")
        }
-
-        information[0].nome=nom
-        information[0].agee=age
-        information[0].emaile=email
-        information[0].psswordee=passworde
-       console.log(information)
+   
+        user.nome=nom
+       user.agee=age
+        user.emaile=email
+      user.psswordee=passworde
+    information.push(user)
+    console.log(information)
 } else if (asck.toLowerCase() == "login") {
 
   let emailee=prompt(" enter email")
-   let motpass=prompt()
+   let motpass=prompt(" enter password")
+   let confermemail= information.some(e=> e.emaile === emailee)
+   let confermmotpass= information.some(e => e.passworde == motpass)
+   if( !confermemail || !confermmotpass)
+
+    console.log(" 3nda eail ola mot de pass ghalat")
+  
 } else {
     console.log("Chokran");
 }
